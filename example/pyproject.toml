@@ -1,0 +1,7 @@
+[project]
+name = "wavelength-droplet-sizing-project"
+version = "0.1.0"
+requires-python = "==3.12.1"
+dependencies = [
+    "ansys-fluent-core==0.37.2",
+]
